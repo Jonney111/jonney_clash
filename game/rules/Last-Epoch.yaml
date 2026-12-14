@@ -10,6 +10,7 @@ payload:
   - IP-CIDR,43.154.176.0/20,no-resolve
   - IP-CIDR,150.109.48.0/20,no-resolve
   - IP-CIDR,124.156.112.0/20,no-resolve
+  - IP-CIDR,175.99.0.0/20,no-resolve
   #- DOMAIN-SUFFIX,pathofexile2.com
  #火炬之光无线  
   - DOMAIN-SUFFIX,xdgtw.com
